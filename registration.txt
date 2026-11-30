@@ -1,0 +1,4 @@
+Student Name: Ravi
+Register Number: 101
+Event Name: Technical Fest
+Registration Date: 30-11-2026
