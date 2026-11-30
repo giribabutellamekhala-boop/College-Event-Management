@@ -1,3 +1,5 @@
 Event 1: Technical Fest
 Event 2: Cultural Fest
 Event 3: Sports Day
+Event 4: Workshop
+Event 5: Coding Competition
